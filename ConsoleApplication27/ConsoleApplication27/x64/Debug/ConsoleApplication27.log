@@ -1,0 +1,84 @@
+﻿  ConsoleApplication27.cpp
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsString.h(55,24): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'ConsoleApplication27.cpp')
+  
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsString.h(200,20): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'ConsoleApplication27.cpp')
+  
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsString.h(313,24): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'ConsoleApplication27.cpp')
+  
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsString.h(343,24): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'ConsoleApplication27.cpp')
+  
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsString.h(382,16): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'ConsoleApplication27.cpp')
+  
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsString.h(538,15): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'ConsoleApplication27.cpp')
+  
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsString.h(541,19): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'ConsoleApplication27.cpp')
+  
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsDate.h(179,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'ConsoleApplication27.cpp')
+  
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsUsers.h(208,9): warning C4240: nonstandard extension used: access to 'clsUsers::stLogenRegester' now defined to be 'public', previously it was defined to be 'private'
+  (compiling source file 'ConsoleApplication27.cpp')
+      C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsUsers.h(36,9):
+      see declaration of 'clsUsers::stLogenRegester'
+  
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsBankClient.h(219,9): warning C4240: nonstandard extension used: access to 'clsBankClient::stInfo' now defined to be 'public', previously it was defined to be 'private'
+  (compiling source file 'ConsoleApplication27.cpp')
+      C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsBankClient.h(154,9):
+      see declaration of 'clsBankClient::stInfo'
+  
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsBankClient.h(30,42): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'ConsoleApplication27.cpp')
+  
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsBankClient.h(174,23): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'ConsoleApplication27.cpp')
+  
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsBankClient.h(186,23): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'ConsoleApplication27.cpp')
+  
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsAddNewClient.h(37,68): warning C4244: 'argument': conversion from 't' to 'float', possible loss of data
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsAddNewClient.h(37,68): warning C4244:         with
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsAddNewClient.h(37,68): warning C4244:         [
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsAddNewClient.h(37,68): warning C4244:             t=double
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsAddNewClient.h(37,68): warning C4244:         ]
+  (compiling source file 'ConsoleApplication27.cpp')
+  
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsUpdateClient.h(43,67): warning C4244: 'argument': conversion from 't' to 'float', possible loss of data
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsUpdateClient.h(43,67): warning C4244:         with
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsUpdateClient.h(43,67): warning C4244:         [
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsUpdateClient.h(43,67): warning C4244:             t=double
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsUpdateClient.h(43,67): warning C4244:         ]
+  (compiling source file 'ConsoleApplication27.cpp')
+  
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsTotalBalance.h(58,42): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'ConsoleApplication27.cpp')
+  
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsTransferSenderToResever.h(43,52): warning C4244: '=': conversion from 't' to 'float', possible loss of data
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsTransferSenderToResever.h(43,52): warning C4244:         with
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsTransferSenderToResever.h(43,52): warning C4244:         [
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsTransferSenderToResever.h(43,52): warning C4244:             t=double
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsTransferSenderToResever.h(43,52): warning C4244:         ]
+  (compiling source file 'ConsoleApplication27.cpp')
+  
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsTransferSenderToResever.h(48,53): warning C4244: '=': conversion from 't' to 'float', possible loss of data
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsTransferSenderToResever.h(48,53): warning C4244:         with
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsTransferSenderToResever.h(48,53): warning C4244:         [
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsTransferSenderToResever.h(48,53): warning C4244:             t=double
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsTransferSenderToResever.h(48,53): warning C4244:         ]
+  (compiling source file 'ConsoleApplication27.cpp')
+  
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsTransferSenderToResever.h(89,33): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'ConsoleApplication27.cpp')
+  
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsDeleteScreen.h(4,9): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'ConsoleApplication27.cpp')
+  
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsBankClient.h(396,1): warning C4715: 'clsBankClient::Save': not all control paths return a value
+C:\Users\User\source\repos\ConsoleApplication27\ConsoleApplication27\clsUsers.h(359,1): warning C4715: 'clsUsers::Save': not all control paths return a value
+  ConsoleApplication27.vcxproj -> C:\Users\User\source\repos\ConsoleApplication27\x64\Debug\ConsoleApplication27.exe
